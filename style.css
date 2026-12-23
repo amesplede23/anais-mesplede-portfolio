@@ -6,8 +6,8 @@
 @font-face {
   font-family: "AM";
   src:
-    url("font/Amfont.ttf") format("truetype"),
-    url("font/Amfont.ttf") format("truetype");
+    url("Font/AmFont.ttf") format("truetype"),
+    url("Font/AmFont.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
