@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PORTFOLIO — ANAÏS MESPLÈDE (v116)
+   PORTFOLIO — ANAÏS MESPLÈDE (v117)
    Feuille de style globale (Accueil + Page Projets + Détail Projet + Fanzine + Cycle'up + Coloriages)
    ========================================================================== */
 
@@ -162,7 +162,7 @@ p {
 
 .text-underline {
   text-decoration-line: underline;
-  text-decoration-style: dotted;
+  text-decoration-style: solid;
   text-decoration-color: var(--color-pink-primary);
   text-underline-offset: 5px;
   text-decoration-thickness: 2.5px;
@@ -590,11 +590,12 @@ p {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 1.5rem 2rem;
 }
 
 .btn-cv {
+  flex-shrink: 0;
   width: min(130px, 36vw);
   height: 54.94px;
 }
@@ -609,6 +610,7 @@ p {
   font-weight: 700;
   color: var(--color-pink-primary);
   border-bottom: 2.5px dotted var(--color-mint-pastel);
+  white-space: nowrap;
   transition: color var(--transition-fast), border-color var(--transition-fast);
 }
 
