@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PORTFOLIO — ANAÏS MESPLÈDE (v115)
+   PORTFOLIO — ANAÏS MESPLÈDE (v116)
    Feuille de style globale (Accueil + Page Projets + Détail Projet + Fanzine + Cycle'up + Coloriages)
    ========================================================================== */
 
@@ -162,10 +162,10 @@ p {
 
 .text-underline {
   text-decoration-line: underline;
-  text-decoration-style: wavy;
+  text-decoration-style: dotted;
   text-decoration-color: var(--color-pink-primary);
   text-underline-offset: 5px;
-  text-decoration-thickness: 1.75px;
+  text-decoration-thickness: 2.5px;
 }
 
 .sr-only {
@@ -589,7 +589,7 @@ p {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 1.5rem 2rem;
 }
@@ -1139,6 +1139,36 @@ p {
   display: flex;
   flex-direction: column;
   gap: 1.35rem;
+}
+
+/* Liste des logos dans la section OUTIL / OUTILS des pages projet */
+.project-tools-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.85rem 1.15rem;
+  margin-top: 0.25rem;
+}
+
+.project-tools-list .tool-item {
+  width: 60px;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.project-tools-list .tool-icon {
+  width: clamp(38px, 4vw, 48px);
+  height: clamp(38px, 4vw, 48px);
+  object-fit: contain;
+}
+
+.project-tools-list .tool-name {
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-ink-soft);
 }
 
 /* Galerie duo (Affiche Interactive) */
@@ -2847,8 +2877,6 @@ html {
     padding-block: 1rem;
   }
 }
-
-
 
 /* ==========================================================================
    PAGE CONTACT (v9 — carré rose légèrement élargi)
