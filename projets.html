@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets — Graphisme, Réalisation &amp; Création Numérique | Anaïs Mesplède</title>
+  <meta name="description" content="Découvrez les projets d'Anaïs Mesplède, étudiante en BUT MMI : court-métrage Vis-à-Vis, affiche interactive SAE 303, fanzine Bad Bunny, identité visuelle Cycle'up et cartes de coloriage.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Anaïs Mesplède">
+  <!-- Remplace par l'URL définitive de ton site une fois en ligne -->
+  <link rel="canonical" href="https://ton-domaine.fr/projets.html">
+
+  <!-- Open Graph (LinkedIn, Discord, Facebook, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Anaïs Mesplède — Portfolio">
+  <meta property="og:title" content="Projets — Graphisme, Réalisation &amp; Création Numérique | Anaïs Mesplède">
+  <meta property="og:description" content="Court-métrage, affiche interactive, fanzine, identité visuelle et illustrations print : explorez les projets réalisés par Anaïs Mesplède.">
+  <meta property="og:url" content="https://ton-domaine.fr/projets.html">
+  <meta property="og:image" content="https://ton-domaine.fr/Fanzine%20BB/mockeup%20fanzine.jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projets — Graphisme, Réalisation &amp; Création Numérique | Anaïs Mesplède">
+  <meta name="twitter:description" content="Découvrez les réalisations en création numérique, graphisme, édition et audiovisuel d'Anaïs Mesplède.">
+  <meta name="twitter:image" content="https://ton-domaine.fr/Fanzine%20BB/mockeup%20fanzine.jpeg">
+
+  <!-- Données structurées JSON-LD (Schema.org CollectionPage) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Projets — Anaïs Mesplède",
+      "description": "Sélection de projets en création numérique, graphisme, édition, UX/UI et réalisation audiovisuelle réalisés par Anaïs Mesplède.",
+      "url": "https://ton-domaine.fr/projets.html",
+      "inLanguage": "fr",
+      "creator": {
+        "@type": "Person",
+        "name": "Anaïs Mesplède",
+        "url": "https://ton-domaine.fr/"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Court-métrage Vis-à-Vis",
+            "url": "https://ton-domaine.fr/court-metrage.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Affiche Interactive (SAE 303)",
+            "url": "https://ton-domaine.fr/affiche-interactive.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fanzine Bad Bunny",
+            "url": "https://ton-domaine.fr/fanzine.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Cycle'up — Identité visuelle & UX/UI",
+            "url": "https://ton-domaine.fr/cycle-up.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Cartes Coloriage",
+            "url": "https://ton-domaine.fr/coloriages.html"
+          }
+        ]
+      }
+    }
+  </script>
+
+  <!-- Favicon : logo affiché dans l'onglet du navigateur -->
+  <link rel="icon" type="image/svg+xml" href="element svg/logo menue.svg">
+
+  <!-- Google Fonts : Montserrat (titres et textes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style globale (?v=48 force le rechargement du navigateur) -->
+  <link rel="stylesheet" href="style.css?v=48">
+
+  <!-- Script global déjà créé -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- =====================================================================
+       HEADER STICKY (identique sur les pages)
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Accueil — Anaïs Mesplède">
+        <img src="element svg/logo menue.svg" alt="Logo Anaïs Mesplède">
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="projets.html" class="nav-link active" aria-current="page" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="laboratoire.html" class="nav-link" data-i18n="nav.lab">Laboratoire</a></li>
+            <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Bouton langue -->
+        <button
+          type="button"
+          class="lang-btn"
+          title="Switch to English"
+          aria-label="Switch to English"
+        >
+          <img src="element svg/drapeau en menue.svg" alt="FR / EN">
+        </button>
+
+        <!-- Bouton menu burger -->
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Ouvrir le menu de navigation"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       DENTELLE EN HAUT + ÉTOILE ROSE SUR LE BORD DROIT
+       ===================================================================== -->
+  <div class="lace-band lace-band--top" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       CONTENU PRINCIPAL — PAGE PROJETS
+       ===================================================================== -->
+  <main id="contenu-principal" class="site-main projects-page">
+    <section class="projects-section" aria-labelledby="projects-title">
+      <div class="container">
+        <!-- En-tête avec décors (style maquette) -->
+        <div class="projects-header reveal">
+          <div class="projects-title-wrap">
+            <img
+              src="element svg/Etoile 1.svg"
+              alt=""
+              class="projects-deco-title-star"
+              aria-hidden="true"
+            >
+            <img
+              src="element svg/fleure2.svg"
+              alt=""
+              class="projects-deco-title-flower"
+              aria-hidden="true"
+            >
+            <h1 class="projects-title" id="projects-title" data-i18n="projects.title">Projets</h1>
+          </div>
+        </div>
+
+        <!-- Grille 2 colonnes de boutons cliquables (visuel + texte en dessous) -->
+        <div class="projects-grid">
+          <!-- 1. Vis-à-Vis -->
+          <div class="project-card-wrap">
+            <a class="project-card" href="court-metrage.html" aria-label="Voir le projet Court-métrage Vis-à-Vis">
+              <div class="project-card-media-wrap">
+                <div class="project-card-media">
+                  <img src="visavis.png" alt="photo illustration du court-metrage vis-a-vis">
+                </div>
+              </div>
+              <span class="project-card-label" data-i18n="projects.shortfilm">COURT-METRAGE</span>
+            </a>
+            <img class="project-deco project-deco--spiral" src="element svg/Spiral 1.svg" alt="" aria-hidden="true">
+          </div>
+
+          <!-- 2. Affiche Interactive -->
+          <a href="affiche-interactive.html" class="project-card reveal reveal-delay-1" aria-label="Voir le projet Affiche Interactive">
+            <div class="project-card-media-wrap">
+              <img
+                src="element svg/Etoile 1.svg"
+                alt=""
+                class="project-deco project-deco--star-left"
+                aria-hidden="true"
+              >
+              <div class="project-card-media">
+                <img src="affiche interactive/affiches imprimer.jpg" alt="Affiche interactive imprimée — Sensibilisation aux violences conjugales">
+              </div>
+            </div>
+            <span class="project-card-label" data-i18n="projects.poster">Affiche Interactive</span>
+          </a>
+
+          <!-- 3. Fanzine -->
+          <a href="fanzine.html" class="project-card reveal" aria-label="Voir le projet Fanzine Bad Bunny">
+            <div class="project-card-media-wrap">
+              <img
+                src="element svg/scotch.svg"
+                alt=""
+                class="project-deco project-deco--scotch"
+                aria-hidden="true"
+              >
+              <div class="project-card-media">
+                <img src="Fanzine BB/mockeup fanzine.jpeg" alt="Mockup du fanzine Bad Bunny — Design graphique et édition">
+              </div>
+            </div>
+            <span class="project-card-label" data-i18n="projects.fanzine">FANZINE</span>
+          </a>
+
+          <!-- 4. Cycle' Up -->
+          <a href="cycle-up.html" class="project-card reveal reveal-delay-1" aria-label="Voir le projet Cycle' Up">
+            <div class="project-card-media-wrap">
+              <img
+                src="element svg/Bouton 3.svg"
+                alt=""
+                class="project-deco project-deco--button"
+                aria-hidden="true"
+              >
+              <div class="project-card-media">
+                <img src="cycle'up/Com_stickers_livrable.jpeg" alt="Identité visuelle et stickers du projet Cycle'up">
+              </div>
+            </div>
+            <span class="project-card-label" data-i18n="projects.cycleup">CYCLE' UP</span>
+          </a>
+
+          <!-- 5. Cartes coloriage -->
+          <a href="coloriages.html" class="project-card reveal" aria-label="Voir le projet Cartes Coloriage">
+            <div class="project-card-media-wrap">
+              <img
+                src="element svg/etoile deco 1.svg"
+                alt=""
+                class="project-deco project-deco--burst"
+                aria-hidden="true"
+              >
+              <div class="project-card-media">
+                <img src="coloriage/print1.png" alt="Cartes de coloriage illustrées — Anaïs Mesplède">
+              </div>
+            </div>
+            <span class="project-card-label" data-i18n="projects.coloring">CARTES<br>COLORIAGE</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       DENTELLE AU-DESSUS DU FOOTER
+       ===================================================================== -->
+  <div class="lace-band lace-band--bottom" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       FOOTER COMMUN
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-socials">
+        <a
+          href="https://www.instagram.com/anais.mesplede?bqrl=NGI2aGtxZXAyeWc2&utm_source=qr"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram d'Anaïs Mesplède"
+        >
+          <img src="element svg/logo instagram.svg" alt="" class="social-icon">
+          <span class="social-label">Instagram</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/ana%C3%AFs-mespl%C3%A8de-47a112300/"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn d'Anaïs Mesplède"
+        >
+          <img src="element svg/logo linkdin footer.svg" alt="" class="social-icon">
+          <span class="social-label">LinkedIn</span>
+        </a>
+      </div>
+
+      <a href="mentions-legales.html" class="footer-legal" data-i18n="footer.legal">Mentions légales</a>
+    </div>
+
+    <div class="container footer-brand-wrap">
+      <p class="footer-brand">Anaïs Mesplède</p>
+    </div>
+
+    <div class="footer-hearts" aria-hidden="true"></div>
+  </footer>
+
+  <script src="lang.js"></script>
+</body>
+</html>

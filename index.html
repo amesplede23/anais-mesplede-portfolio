@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anaïs Mesplède — Portfolio Création Numérique, Graphisme &amp; Réalisation</title>
+  <meta name="description" content="Portfolio d'Anaïs Mesplède, étudiante en BUT MMI à l'IUT de Tarbes spécialisée en création numérique, réalisation, arts graphiques, illustration et identité visuelle. À la recherche d'un stage.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Anaïs Mesplède">
+  <!-- Remplace par l'URL définitive de ton site une fois en ligne -->
+  <link rel="canonical" href="https://ton-domaine.fr/">
+
+  <!-- Open Graph (LinkedIn, Discord, Facebook, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Anaïs Mesplède — Portfolio">
+  <meta property="og:title" content="Anaïs Mesplède — Portfolio Création Numérique &amp; Arts Graphiques">
+  <meta property="og:description" content="Étudiante en BUT MMI spécialisée en création numérique, réalisation et arts graphiques. Découvrez mes projets, illustrations et courts-métrages.">
+  <meta property="og:url" content="https://ton-domaine.fr/">
+  <meta property="og:image" content="https://ton-domaine.fr/images%20png%20+%20gif%20deco/Photo%20moi%20V2.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anaïs Mesplède — Portfolio Création Numérique &amp; Arts Graphiques">
+  <meta name="twitter:description" content="Étudiante en BUT MMI spécialisée en création numérique, réalisation et arts graphiques. Découvrez mes projets et mon univers visuel.">
+  <meta name="twitter:image" content="https://ton-domaine.fr/images%20png%20+%20gif%20deco/Photo%20moi%20V2.png">
+
+  <!-- Données structurées JSON-LD (Schema.org Person) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Anaïs Mesplède",
+      "url": "https://ton-domaine.fr/",
+      "image": "https://ton-domaine.fr/images%20png%20+%20gif%20deco/Photo%20moi%20V2.png",
+      "jobTitle": "Étudiante en BUT MMI — Création numérique",
+      "description": "Étudiante en BUT MMI à l'IUT de Tarbes spécialisée en création numérique, réalisation, arts graphiques, illustration et identité visuelle.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "IUT de Tarbes"
+      },
+      "knowsAbout": [
+        "Création numérique",
+        "Réalisation audiovisuelle",
+        "Illustration",
+        "Identité visuelle",
+        "Affiches et édition",
+        "Graphisme"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/anais.mesplede",
+        "https://www.linkedin.com/in/ana%C3%AFs-mespl%C3%A8de-47a112300/"
+      ]
+    }
+  </script>
+
+  <!-- Favicon : logo affiché dans l'onglet du navigateur -->
+  <link rel="icon" type="image/svg+xml" href="element svg/logo menue.svg">
+
+  <!-- Google Fonts : Montserrat (titres et textes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style globale (?v=40 force le rechargement du navigateur) -->
+  <link rel="stylesheet" href="style.css?v=40">
+
+  <!-- Script global déjà créé -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Lien d'évitement pour l'accessibilité clavier -->
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- =====================================================================
+       HEADER STICKY (identique sur les 10 pages)
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Accueil — Anaïs Mesplède">
+        <img src="element svg/logo menue.svg" alt="Logo Anaïs Mesplède">
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="projets.html" class="nav-link" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="laboratoire.html" class="nav-link" data-i18n="nav.lab">Laboratoire</a></li>
+            <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Bouton langue -->
+        <button
+          type="button"
+          class="lang-btn"
+          title="Switch to English"
+          aria-label="Switch to English"
+        >
+          <img src="element svg/drapeau en menue.svg" alt="FR / EN">
+        </button>
+
+        <!-- Bouton menu burger (3 barres rose vif sans contour carré sur mobile) -->
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Ouvrir le menu de navigation"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       CONTENU PRINCIPAL — PAGE D'ACCUEIL
+       ===================================================================== -->
+  <main id="contenu-principal" class="site-main home-page">
+
+    <!-- 1. HERO : statut de recherche + prénom SVG + présentation + portrait -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <!-- Badge de recherche : GIF à gauche + texte rose vif en AM -->
+        <p class="hero-status reveal">
+          <img
+            src="images png + gif deco/gribouilli.gif"
+            alt=""
+            class="hero-status-gif"
+            aria-hidden="true"
+          >
+          <span class="hero-status-text accent-am" data-i18n="home.status">Actuellement à la recherche d'un stage</span>
+        </p>
+
+        <!-- Grand titre ANAÏS en SVG (prenom.svg) légèrement réduit -->
+        <h1 class="hero-name reveal" id="hero-title">
+          <img
+            src="element svg/prenom.svg"
+            alt="Anaïs Mesplède — Portfolio création numérique et arts graphiques"
+            class="hero-name-svg"
+          >
+        </h1>
+
+        <!-- Grille 2 colonnes : texte + actions à gauche / portrait + bulle à droite -->
+        <div class="hero-grid">
+          <div class="hero-text-col reveal">
+            <!-- Duo fleur + spirale collé en haut à gauche du texte -->
+            <div class="hero-text-decos" aria-hidden="true">
+              <img
+                src="element svg/fleure2.svg"
+                alt=""
+                class="hero-deco-flower"
+              >
+              <img
+                src="element svg/Spiral 3.svg"
+                alt=""
+                class="hero-deco-spiral"
+              >
+            </div>
+
+            <div class="hero-copy">
+              <p data-i18n="home.copy.p1">
+                De la <span class="text-pink">réalisation</span> aux <span class="text-pink">arts graphiques</span>,
+                mon but est toujours le même :
+                <span class="text-underline">vous raconter des histoires grâce à mes visuels.</span>
+              </p>
+
+              <p data-i18n="home.copy.p2">
+                Ce qui me passionne avant tout, c’est de
+                <em>concevoir des esthétiques, d’imaginer et d’immerger les gens dans des univers uniques.</em>
+                Que ce soit à travers une affiche, un dépliant print, une interface ou un court-métrage,
+                <strong class="text-pink">j’aime donner du sens aux images.</strong>
+              </p>
+            </div>
+
+            <!-- Bouton CV (2 SVG superposés) + lien "Voir mes projets →" -->
+            <div class="hero-actions">
+              <a
+                href="Anais_Mesplede_CV.pdf"
+                class="btn-swap btn-cv"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="CV d'Anaïs Mesplède (PDF)"
+                aria-label="Ouvrir le CV d'Anaïs Mesplède"
+              >
+                <img src="element svg/bouton CV1.svg" alt="CV d'Anaïs Mesplède" class="btn-img-default">
+                <img src="element svg/bouton cv2.svg" alt="" class="btn-img-hover" aria-hidden="true">
+              </a>
+
+              <a href="projets.html" class="link-projects">
+                <span data-i18n="home.cta.projects">Voir mes projets</span>
+                <span class="link-projects-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Colonne droite : étoile rose pâle derrière portrait + SVG texte -->
+          <div class="hero-media-col reveal reveal-delay-1">
+            <div class="hero-portrait-wrap">
+              <img
+                src="element svg/etoile page d'acceuil.svg"
+                alt=""
+                class="hero-hey-star"
+                aria-hidden="true"
+              >
+
+              <img
+                src="images png + gif deco/Photo moi V2.png"
+                alt="Portrait d’Anaïs Mesplède, étudiante en création numérique"
+                class="hero-portrait"
+              >
+
+              <img
+                src="element%20svg/Hey,%20hi,hello,yo,what's%20up%3F.svg"
+                alt="Hey, Hi, Hello, Yo, What's up?"
+                class="hero-hey"
+              >
+
+              <div class="hero-portrait-decos" aria-hidden="true">
+                <img
+                  src="element svg/Fleure3.svg"
+                  alt=""
+                  class="hero-deco-mint-flower"
+                >
+                <img
+                  src="element svg/Etoile 1.svg"
+                  alt=""
+                  class="hero-deco-star-pink"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECTION LOGICIELS -->
+    <section class="home-tools" id="logiciels" aria-labelledby="logiciels-title">
+      <div class="container">
+        <div class="section-heading-wrap reveal">
+          <img
+            src="element svg/fleure2.svg"
+            alt=""
+            class="heading-deco"
+            aria-hidden="true"
+          >
+          <h2 class="section-heading section-heading--tools accent-am" id="logiciels-title" data-i18n="home.tools.title">LOGICIELS</h2>
+        </div>
+
+        <ul class="tools-grid reveal reveal-delay-1">
+          <li class="tool-item">
+            <img src="element svg/PS logo.svg" alt="Adobe Photoshop" class="tool-icon">
+            <span class="tool-name">Photoshop</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/AI logo.svg" alt="Adobe Illustrator" class="tool-icon">
+            <span class="tool-name">Illustrator</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/Id logo.svg" alt="Adobe InDesign" class="tool-icon">
+            <span class="tool-name">InDesign</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/figma logo.svg" alt="Figma" class="tool-icon">
+            <span class="tool-name">Figma</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/DR logo.svg" alt="DaVinci Resolve" class="tool-icon">
+            <span class="tool-name">DaVinci</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/Cap Cut logo.svg" alt="CapCut" class="tool-icon">
+            <span class="tool-name">CapCut</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/Procreate logo.svg" alt="Procreate" class="tool-icon">
+            <span class="tool-name">Procreate</span>
+          </li>
+          <li class="tool-item">
+            <img src="element svg/Afinnity logo.svg" alt="Affinity" class="tool-icon">
+            <span class="tool-name">Affinity</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. SECTION COMPÉTENCES & FORMATIONS -->
+    <section class="home-profile" id="parcours" aria-label="Compétences et formations">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="profile-col profile-col--skills reveal">
+            <div class="profile-block">
+              <div class="profile-heading-wrap">
+                <img
+                  src="element svg/Spiral 3.svg"
+                  alt=""
+                  class="profile-deco-side profile-deco-spiral"
+                  aria-hidden="true"
+                >
+                <h2 class="section-heading accent-am" data-i18n="home.skills.title">COMPÉTENCES</h2>
+              </div>
+
+              <ul class="skills-list">
+                <li data-i18n="home.skills.1">Réalisation &amp; Écriture AV</li>
+                <li data-i18n="home.skills.2">Illustration</li>
+                <li data-i18n="home.skills.3">Identité visuelle</li>
+                <li data-i18n="home.skills.4">Affiches &amp; Édition</li>
+                <li data-i18n="home.skills.5">Graphisme</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="profile-col profile-col--education reveal reveal-delay-1">
+            <div class="profile-block">
+              <div class="profile-heading-wrap">
+                <img
+                  src="element svg/Etoile 1.svg"
+                  alt=""
+                  class="profile-deco-side profile-deco-star"
+                  aria-hidden="true"
+                >
+                <h2 class="section-heading accent-am" data-i18n="home.education.title">FORMATIONS</h2>
+              </div>
+
+              <div class="education-list">
+                <article class="education-item">
+                  <h3 data-i18n="home.education.1.title">BUT MMI (Métiers du multimédia et de l’internet)</h3>
+                  <p data-i18n="home.education.1.school">IUT de Tarbes</p>
+                  <p class="education-date">2025-2028</p>
+                </article>
+
+                <article class="education-item">
+                  <h3 data-i18n="home.education.2.title">Bac STMG - Mention Assez Bien - Option RH</h3>
+                  <p data-i18n="home.education.2.school">Lycée Charles Despiau, Mont-de-Marsan</p>
+                  <p class="education-date">2022-2025</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       DENTELLE AU-DESSUS DU FOOTER
+       ===================================================================== -->
+  <div class="lace-band lace-band--bottom" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       FOOTER COMMUN
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-socials">
+        <a
+          href="https://www.instagram.com/anais.mesplede?bqrl=NGI2aGtxZXAyeWc2&utm_source=qr"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram d'Anaïs Mesplède"
+        >
+          <img src="element svg/logo instagram.svg" alt="" class="social-icon">
+          <span class="social-label">Instagram</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/ana%C3%AFs-mespl%C3%A8de-47a112300/"
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn d'Anaïs Mesplède"
+        >
+          <img src="element svg/logo linkdin footer.svg" alt="" class="social-icon">
+          <span class="social-label">LinkedIn</span>
+        </a>
+      </div>
+
+      <a href="mentions-legales.html" class="footer-legal" data-i18n="footer.legal">Mentions légales</a>
+    </div>
+
+    <div class="container footer-brand-wrap">
+      <p class="footer-brand">Anaïs Mesplède</p>
+    </div>
+
+    <div class="footer-hearts" aria-hidden="true"></div>
+  </footer>
+
+  <script src="lang.js"></script>
+</body>
+</html>
